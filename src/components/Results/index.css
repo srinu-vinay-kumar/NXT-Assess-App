@@ -1,0 +1,114 @@
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Roboto";
+}
+
+.results__container {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4.5vw;
+}
+
+/* * time out section */
+
+.time__out__section,
+.submit__results__section {
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3vh 3vw;
+  gap: 2vh;
+  box-shadow: 0px 0px 4px 10px rgba(218, 228, 250, 0.5);
+}
+
+.time__out__img,
+.results__success__img {
+  width: 80%;
+}
+
+.time__out__heading {
+  color: rgba(71, 85, 105, 1);
+}
+
+.time__out__description {
+  color: rgba(100, 116, 139, 1);
+}
+
+.time__out__score {
+  color: rgba(22, 70, 135, 1);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1vw;
+  font-size: large;
+}
+
+.time__out__score > span {
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.time__out__btn,
+.submit__results__btn {
+  background-color: rgba(22, 70, 135, 1);
+  color: white;
+  font-weight: 700;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 1.5vh 10vw;
+}
+
+/* * submit result */
+
+.submit__results__text {
+  color: rgba(71, 85, 105, 1);
+  font-weight: 500;
+}
+
+.submit__results__time__taken {
+  color: rgba(51, 65, 85, 1);
+  font-weight: 500;
+  font-size: large;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5vw;
+}
+
+.submit__results__time__taken > span {
+  color: rgba(22, 70, 135, 1);
+  font-weight: 500;
+  font-size: larger;
+}
+
+.submit__results__score {
+  color: rgba(22, 70, 135, 1);
+  font-weight: 500;
+  font-size: large;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5vw;
+}
+
+.submit__results__score > span {
+  color: rgba(4, 70, 130, 1);
+  font-weight: bold;
+  font-size: xx-large;
+}
+
+@media (min-width: 768px) {
+  .time__out__img,
+  .results__success__img {
+    width: 70%;
+  }
+}

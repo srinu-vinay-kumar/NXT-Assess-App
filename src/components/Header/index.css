@@ -1,0 +1,24 @@
+.navbar {
+  background-color: rgba(38, 56, 104, 1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3vh 8vw;
+}
+
+.logout__btn {
+  background-color: transparent;
+  border: 1px solid rgba(241, 245, 249, 1);
+  color: rgba(241, 245, 249, 1);
+  border-radius: 8px;
+  padding: 1.4vh 5vw;
+}
+
+@media (min-width: 1200px) {
+  .website__logo {
+    width: 10%;
+  }
+  .logout__btn {
+    padding: 1.4vh 3vw;
+  }
+}

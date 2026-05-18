@@ -1,0 +1,106 @@
+.container {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Roboto";
+}
+
+.login__container {
+  display: flex;
+  align-items: center;
+  justify-content: stretch;
+  flex-direction: column;
+  gap: 5vh;
+  max-width: 90vw;
+  width: 100%;
+}
+
+.login__form {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  width: 90%;
+  gap: 3vh;
+}
+
+.input__section {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  width: 100%;
+  gap: 1vh;
+}
+
+.login__btn {
+  width: 100%;
+  margin-top: 4vh;
+  background-color: rgba(38, 56, 104, 1);
+  color: white;
+  font-weight: bold;
+  border-radius: 7px;
+  border: 0;
+  padding: 2vh 0;
+  cursor: pointer;
+}
+
+.user__input {
+  width: 100%;
+  outline: 0;
+  padding: 1.4vh 3vw;
+  border: 1.5px solid rgba(215, 223, 233, 1);
+}
+
+.show__password__input {
+  border: 1px solid rgba(126, 133, 142, 1);
+}
+
+.input__label {
+  color: rgba(126, 133, 142, 1);
+  font-weight: bold;
+}
+
+.show__password__section {
+  margin-left: 2vw;
+  cursor: pointer;
+}
+
+.error__msg {
+  color: rgba(239, 68, 68, 1);
+}
+
+@media (min-width: 768px) {
+  .container {
+    background-color: rgba(250, 251, 254, 1);
+  }
+  .login__container {
+    background-color: white;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    padding: 4vh 0;
+    width: 100%;
+    max-width: 75vw;
+  }
+}
+
+@media (min-width: 1200px) {
+  .login__container {
+    max-width: 50vw;
+    width: 100%;
+  }
+
+  .user__input {
+    padding: 1.4vh 2vw;
+  }
+
+  .show__password__section {
+    margin-left: 1vw;
+  }
+
+  .login__btn {
+    font-size: large;
+  }
+}
